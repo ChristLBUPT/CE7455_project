@@ -650,6 +650,8 @@ class App:
 
 
 if __name__ == "__main__":
+    from transformer_lens.loading_from_pretrained import OFFICIAL_MODEL_NAMES
+    OFFICIAL_MODEL_NAMES.append('my_model')
     top_parser = argparse.ArgumentParser()
     top_parser.add_argument("config_file")
     args = top_parser.parse_args()

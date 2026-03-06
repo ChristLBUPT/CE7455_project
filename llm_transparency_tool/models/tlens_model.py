@@ -31,7 +31,7 @@ class _RunInfo:
     show_spinner=True,
     hash_funcs={
         transformers.PreTrainedModel: id,
-        transformers.PreTrainedTokenizer: id
+        transformers.PreTrainedTokenizer: id,
     }
 )
 def load_hooked_transformer(
